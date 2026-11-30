@@ -30,4 +30,4 @@ while True:
             result = number1 / number2
             print(f"The result is {result}")
     else:
-        print("Invalid operation")
+        print("Invalid operation, try again")
