@@ -106,6 +106,7 @@ If the file does not exist, the program prints an error and exits.
 
 ```text
 .
+├── LICENSE
 ├── greeting.py
 ├── simple_calculator/
 │   ├── calculator.py
@@ -115,3 +116,7 @@ If the file does not exist, the program prints an error and exits.
     ├── counter.py
     └── Counter.txt
 ```
+
+## License
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for the full text.
